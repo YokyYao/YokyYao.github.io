@@ -251,7 +251,10 @@ My research focuses on <span class="primary-gradient-text">Large Language Models
 
 **Reviewer**
 - *2025*: ICML, ICLR
-- *2026*: ICML，Neurocomputing, DMLR, ACM TIST, NeurIPS, ARR May, AAAI
+- *2026*: ICML，Neurocomputing, DMLR, ACM TIST, NeurIPS, ARR May, AAAI, ICLR
+
+**Chair**
+- *2026*: EMNLP Virtual Chair
 
 <div style="max-width:360px;margin:1rem auto;">
   <script type="text/javascript" id="mapmyvisitors" src="//mapmyvisitors.com/map.js?d=1GHtVJEQ58QnRGGKH0sDvp_o5S9D1EqPlsNWLccts9M&cl=ffffff&w=a"></script>
