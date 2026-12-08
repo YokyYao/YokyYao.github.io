@@ -51,7 +51,7 @@ My research focuses on <span class="primary-gradient-text">Large Language Models
   <div class="highlight-block floating-card">
     <h3><i class="fas fa-globe-asia"></i> World Explorer</h3>
     <ul>
-      <li>Visited <span class="accent-text">14 countries</span> worldwide</li>
+      <li>Visited <span class="accent-text">19 countries</span> worldwide</li>
       <li>Traveled to <span class="accent-text">32 provinces and territories</span> in China</li>
       <li>Rich experience in <span class="primary-gradient-text">driving and hiking</span></li>
     </ul>
