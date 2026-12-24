@@ -59,6 +59,7 @@ My research focuses on <span class="primary-gradient-text">Large Language Models
 </div>
 
 # <i class="fas fa-fire"></i> News
+- *2026.12*: &nbsp;🎉 Our paper [Weave Forcing](#weave-forcing) has been accepted at the Fifteenth International Conference on Learning Representations (ICLR 2027).
 - *2026.10*: &nbsp;🎉 1 Paper is accepted by The Fortieth Annual Conference on Neural Information Processing Systems (NeurIPS 2026). <span class="accent-text">See you in Sydney, Austrilia!</span>
 - *2026.08*: &nbsp;🎉 1 Paper is accepted by The Thirty-First Empirical Methods in Natural Language Processing (EMNLP 2026) Main Conference **Oral**.
 - *2026.05*: &nbsp;🎉 1 Paper is accepted by The Forty-Third International Conference on Machine Learning (ICML 2026).
@@ -73,6 +74,22 @@ My research focuses on <span class="primary-gradient-text">Large Language Models
 - *2025.03*: &nbsp;✈️ I have joined <span class="primary-gradient-text">Shanghai AI Lab</span> as a Research Intern under the guidance of Researcher Peng Ye, where I focus on LLM Agents and LLM for Physics.
 
 # <i class="fas fa-file-alt"></i> Publications 
+
+<div class='paper-box floating-card' id="weave-forcing">
+  <div class='paper-box-image'>
+    <div class="badge pulse-accent">ICLR 2027</div>
+    <img src="{{ '/images/ICLR2027.png' | relative_url }}" alt="Weave Forcing combines two characters and a library setting from three earlier shots into a single scene." width="100%">
+  </div>
+  <div class='paper-box-text'>
+    <h3>Weave Forcing: Compositional Memory Routing for Interactive Long Video Generation</h3>
+    <div class="authors">Ziyi Wang, <strong><u>Junchi Yao</u></strong>, Heqian Qiu, Wenbo Shi, Chengjiu Wang, Jinyang He, Binkai Hong, Hongliang Li</div>
+    <div class="venue">ICLR 2027</div>
+    <p>Weave Forcing selects characters and backgrounds separately from earlier shots and combines them in a new scene without retraining the video model.</p>
+    <div class="links">
+      <a href="https://arxiv.org/abs/2610.03510" class="btn-accent"><i class="fas fa-file-alt"></i> Paper</a>
+    </div>
+  </div>
+</div>
 
 <div class='paper-box floating-card'>
   <div class='paper-box-image'>
